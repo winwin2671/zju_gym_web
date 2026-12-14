@@ -12,6 +12,8 @@ import "../globals.css";
 
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { Analytics } from "@vercel/analytics/next";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -78,6 +80,9 @@ export default async function LocaleLayout({
           </main>
           <Footer />
         </NextIntlClientProvider>
+        {/* Vercel observability: no-ops everywhere except on Vercel deployments */}
+        <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   );

@@ -22,6 +22,7 @@ The site answers three questions in order: what is here, where is it, and when i
 - [next-intl 4](https://next-intl.dev) for bilingual routes and messages
 - [Tailwind CSS 4](https://tailwindcss.com) with the ZJU brand tokens in `src/app/globals.css`
 - TypeScript, React 19, lucide-react icons
+- Vercel Analytics and Speed Insights (active on Vercel deployments; silent locally)
 - Fonts served locally: Archivo, Source Sans 3, Noto Sans SC
 
 ## Getting started

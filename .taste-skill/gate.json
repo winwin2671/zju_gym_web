@@ -1,14 +1,6 @@
 {
  "history": [
   {
-   "at": "2026-12-13T17:08:41.158Z",
-   "mode": "hook",
-   "host": "claude",
-   "decision": "allow",
-   "reason": "no build is active here",
-   "stopHookActive": false
-  },
-  {
    "at": "2026-12-13T17:25:19.923Z",
    "mode": "hook",
    "host": "claude",
@@ -154,6 +146,14 @@
   },
   {
    "at": "2026-12-14T14:51:54.926Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-14T17:12:49.140Z",
    "mode": "hook",
    "host": "claude",
    "decision": "allow",
