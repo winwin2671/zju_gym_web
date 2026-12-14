@@ -1,0 +1,430 @@
+{
+  "meta": {
+    "siteTitle": "国际校区体育馆 iZJU Gymnasium",
+    "siteDescription": "浙大国际校区（海宁）体育馆：场馆设施、开放时间、安全须知与微信预约指南。",
+    "bookingTitle": "预约指南",
+    "bookingDescription": "通过微信小程序预约体育馆各项场馆的七步指南——免费，约需一分钟。",
+    "registerTitle": "报名意向",
+    "registerDescription": "登记对体育馆拟开设课程（私教、游泳入门等）的报名意向。",
+    "timetableTitle": "课程时间表 | 国际校区体育馆 iZJU Gymnasium",
+    "timetableDescription": "国际校区体育馆拟开设团课与训练项目的整周课程表——时间为示例，待体育馆确认。"
+  },
+  "nav": {
+    "home": "首页",
+    "booking": "预约指南",
+    "register": "报名",
+    "langSwitchLabel": "语言",
+    "primaryNavLabel": "主导航",
+    "homeAria": "国际校区体育馆 iZJU Gymnasium 首页",
+    "openMenu": "打开菜单",
+    "closeMenu": "关闭菜单",
+    "skipToContent": "跳到主要内容",
+    "timetable": "课程表"
+  },
+  "header": {
+    "bookButton": "微信预约",
+    "bookShort": "预约"
+  },
+  "modal": {
+    "scanLine": "微信扫码打开预约小程序",
+    "scanLineZh": "Scan with WeChat to open the mini program",
+    "searchHint": "无法扫码？进入微信公众号“浙大国际校区微后勤”，点击“公共服务”→“体育场馆”。",
+    "guideLink": "查看预约指南",
+    "close": "关闭",
+    "newToWeChat": "第一次使用微信？微信在国际上也可正常使用，下方指南从安装开始讲起。"
+  },
+  "placeholders": {
+    "qrAlt": "微信小程序二维码",
+    "qrPending": "小程序二维码待提供",
+    "qrPendingZh": "QR pending from Gymnasium"
+  },
+  "home": {
+    "hero": {
+      "title": "国际校区体育馆",
+      "titleZh": "iZJU Gymnasium",
+      "line": "泳池、球场与健身房，面向全校师生。查询场馆位置与开放时间，然后通过微信预约。",
+      "ctaFacilities": "查看场馆",
+      "ctaBooking": "预约指南",
+      "photoAlt": "体育馆A室内游泳池",
+      "stats": {
+        "facilities": "个场馆",
+        "sports": "项运动",
+        "pool": "米恒温泳池",
+        "classes": "项团课"
+      }
+    },
+    "hours": {
+      "heading": "开放时间",
+      "headingZh": "Opening hours",
+      "todayCaveat": "节假日期间开放时间可能不同，请以小程序为准。",
+      "majorLabel": "大部分场馆：",
+      "major": "周一至周五 13:00–22:00 · 周末及节假日 09:00–22:00",
+      "poolLabel": "游泳池：",
+      "pool": "周一至周五 17:30–21:00 · 周末及节假日 13:30–21:00",
+      "updated": "更新日期：2026年12月。临时闭馆信息发布于小程序“资讯”栏。",
+      "todayLine": "今日（{day}）：大部分场馆 {most}，游泳池 {pool}。"
+    },
+    "chips": {
+      "all": "全部",
+      "gym-a": "体育馆A",
+      "gym-b": "体育馆B",
+      "outdoor": "室外"
+    },
+    "facilitiesPage": {
+      "heading": "场馆设施",
+      "headingZh": "Facilities",
+      "intro": "两座体育馆与室外场地共十五个场馆。每张卡片标明位置与开放时间。",
+      "chipsLabel": "场馆分组"
+    },
+    "facilities": {
+      "groups": {
+        "gym-a": "体育馆A",
+        "gym-aZh": "Gymnasium A",
+        "gym-b": "体育馆B",
+        "gym-bZh": "Gymnasium B",
+        "outdoor": "室外场地",
+        "outdoorZh": "Outdoor"
+      },
+      "labels": {
+        "weekdays": "周一至周五",
+        "weekends": "周末及节假日",
+        "outdoorTag": "室外",
+        "tbc": "待确认",
+        "book": "预约",
+        "walkIn": "免预约 · 直接入场",
+        "alwaysOpen": "全天开放"
+      },
+      "items": {
+        "pool": {
+          "name": "游泳池",
+          "nameZh": "Swimming Pool",
+          "note": "需预约游泳票，须佩戴泳帽，提供热水淋浴与储物柜。"
+        },
+        "fitness": {
+          "name": "健身房",
+          "nameZh": "Fitness Center",
+          "note": "有氧器械与自由重量区。"
+        },
+        "squash": {
+          "name": "壁球馆",
+          "nameZh": "Squash Courts",
+          "note": "玻璃门球场，请自备球拍与球。"
+        },
+        "badmintonA": {
+          "name": "羽毛球馆 · A馆",
+          "nameZh": "Badminton Hall · Gym A",
+          "note": "室内场地，球网已架设，请自备球拍与羽毛球。"
+        },
+        "volleyball": {
+          "name": "排球场",
+          "nameZh": "Volleyball Court",
+          "note": "一场比赛请同时预订南场(S)与北场(N)。"
+        },
+        "pickleball": {
+          "name": "匹克球场",
+          "nameZh": "Pickleball Courts",
+          "note": "室内球场，请自备球拍与球。"
+        },
+        "tableTennis": {
+          "name": "乒乓球馆",
+          "nameZh": "Table Tennis Hall",
+          "note": "球台众多，请自备球拍与球。"
+        },
+        "badmintonB": {
+          "name": "羽毛球馆 · B馆",
+          "nameZh": "Badminton Hall · Gym B",
+          "note": "室内场地，球网已架设，请自备球拍与羽毛球。"
+        },
+        "basketballB": {
+          "name": "篮球场 · B馆",
+          "nameZh": "Basketball Court · Gym B",
+          "note": "室内球场，无需预约，直接入场。"
+        },
+        "tennisSemi": {
+          "name": "风雨网球场",
+          "nameZh": "Semi-outdoor Tennis",
+          "note": "有顶棚，小雨可用，请自备球拍与球。"
+        },
+        "tennisEast": {
+          "name": "东侧室外网球场",
+          "nameZh": "East Outdoor Tennis",
+          "note": "配灯光与练习墙，请自备球拍与球。"
+        },
+        "tennisWest": {
+          "name": "西侧室外网球场",
+          "nameZh": "West Outdoor Tennis Courts",
+          "note": "配灯光球场，请自备球拍与球。"
+        },
+        "basketball": {
+          "name": "室外篮球场",
+          "nameZh": "Outdoor Basketball",
+          "note": "夜间配有灯光。"
+        },
+        "football": {
+          "name": "足球场",
+          "nameZh": "Football Field",
+          "note": "配有灯光与遮雨棚。"
+        },
+        "track": {
+          "name": "室外跑道",
+          "nameZh": "Outdoor Running Track",
+          "note": "无需预约，随时入场；灯光于23:00关闭。"
+        }
+      }
+    },
+    "programs": {
+      "heading": "拟开设课程",
+      "headingZh": "Programs & classes",
+      "intro": "校内团体课程与私教指导——五项课程依据校园调查中同学们的需求设计。所示时间与教练均为示例。",
+      "badge": "拟开设 · 待确认",
+      "sampleTag": "(sample 示例)",
+      "cta": "报名意向",
+      "items": {
+        "strength": {
+          "name": "力量训练私教与小班课",
+          "nameZh": "Personal training & small-group strength",
+          "instructorZh": "王教练",
+          "evidence": "调查依据：46位受访者中21人主要目标为力量训练。",
+          "level": "各级水平",
+          "desc": "以自由重量与渐进式力量训练为核心的私教课程。每班最多四人，教练仍会对每位学员的动作、技术与进阶安排进行个别指导，并附上可在课间自行跟随的力量训练计划。"
+        },
+        "swim": {
+          "name": "游泳入门课",
+          "nameZh": "Beginner swimming lessons",
+          "instructorZh": "陈教练",
+          "evidence": "调查依据：游泳受访者兴趣最高（平均4.75/5）。",
+          "level": "初学者",
+          "desc": "在25米恒温泳池进行的零基础游泳课。每次课程涵盖呼吸、身体姿态与一种泳姿的重点练习，教练在池边为每位学员提供反馈。须佩戴泳帽，泳池会为课程预留泳道。"
+        },
+        "clinics": {
+          "name": "球类技巧训练营",
+          "nameZh": "Sport skills clinics",
+          "instructorZh": "李教练",
+          "evidence": "调查依据：第二大目标群体，46人中12人。",
+          "level": "进阶者",
+          "desc": "羽毛球、篮球与壁球的短期专项技术课——步法、击球与实战，由对应项目的教练带领。按周按项目报名，拍类项目请自备球拍。"
+        },
+        "newcomer": {
+          "name": "新手导览与器械介绍",
+          "nameZh": "Newcomer orientation & machines",
+          "instructorZh": "张教练",
+          "evidence": "调查依据：46位受访者中16位为新用户。",
+          "level": "新用户",
+          "desc": "一小时的体育馆导览课：小程序预约流程演示、健身区走读，以及教练陪同的主要器械上手体验。课程结束后即可独立开始锻炼。"
+        },
+        "groupFitness": {
+          "name": "团体健身课（试点）",
+          "nameZh": "Group fitness (pilot)",
+          "instructorZh": "刘教练",
+          "evidence": "调查依据：列于末位，将先以短期试点开设。",
+          "level": "各级水平",
+          "desc": "室内场馆进行的45分钟循环训练课——心肺与力量站点轮换，强度由学员自行把握，教练会为每个站点提供难易调整。课程先以试点学期开设。"
+        }
+      },
+      "carouselLabel": "课程轮播",
+      "prev": "上一组课程",
+      "next": "下一组课程",
+      "viewDetails": "查看详情",
+      "detail": {
+        "about": "课程介绍",
+        "schedule": "上课时间",
+        "instructor": "教练",
+        "level": "适合水平",
+        "location": "上课地点",
+        "cta": "报名意向",
+        "back": "返回首页",
+        "sampleNote": "（示例）",
+        "aboutZh": "About this program"
+      },
+      "timetableLink": "查看完整课程时间表"
+    },
+    "bookingShort": {
+      "heading": "如何预约",
+      "headingZh": "How to book",
+      "s1": "打开小程序",
+      "s2": "选择运动项目",
+      "s3": "点击 预订 并选择时间",
+      "s4": "入场时出示 入场 二维码",
+      "cta": "完整预约指南"
+    }
+  },
+  "safety": {
+    "heading": "安全须知",
+    "headingZh": "Safety",
+    "rules": {
+      "r1": "请携带学生证或工作证，以及预约入场二维码。",
+      "r2": "室内场馆请穿运动服和干净的室内运动鞋。",
+      "r3": "运动前请热身；如感到疼痛或头晕，请立即停止。",
+      "r4": "不会使用器械时，请先询问工作人员。",
+      "r5": "游泳池：入水前先淋浴，佩戴泳帽，不要独自游泳。",
+      "r6": "用完器材请归位，按时离场，方便下一位预约者。"
+    },
+    "companions": {
+      "r1": "Bring your student or staff ID and your booking QR code.",
+      "r2": "Wear sportswear and clean indoor shoes in all indoor halls.",
+      "r3": "Warm up before you start, and stop if you feel pain or dizziness.",
+      "r4": "Not sure how a machine works? Ask the staff before using it.",
+      "r5": "Pool: shower first, wear a swim cap, and never swim alone.",
+      "r6": "Put equipment back and leave on time for the next booking."
+    },
+    "hotlineHeading": "校园 7×24 服务热线",
+    "hotlineEmergency": "紧急求助：",
+    "hotlineMedical": "医疗急救：",
+    "hotlineCampus": "校园服务：",
+    "hotlinePolice": "校园保卫："
+  },
+  "footer": {
+    "visitHeading": "到馆信息",
+    "linksHeading": "快捷链接",
+    "bookingHeading": "预约",
+    "bookingNote": "所有预约均通过微信小程序完成。",
+    "phonePending": "前台电话：待补充",
+    "linkHome": "首页",
+    "linkBooking": "预约指南",
+    "linkRegister": "报名",
+    "credit": "由 BTW 261 课程团队制作，2026年12月。",
+    "disclaimer": "开放时间如有变动，以微信小程序为准。",
+    "campusLogoAlt": "浙江大学国际联合学院（海宁国际校区）",
+    "addressLinkLabel": "在地图中打开",
+    "linkTimetable": "课程时间表",
+    "phoneLabel": "体育馆管家",
+    "officialAccount": "微信公众号",
+    "officialAccountPath": "进入后点击",
+    "phoneLabelZh": "Building Manager"
+  },
+  "bookingPage": {
+    "title": "如何预约场馆",
+    "titleZh": "How to book a facility",
+    "line": "所有预约均通过国际校区体育馆微信小程序完成，免费且约需一分钟。",
+    "qrCaption": "微信扫码打开预约小程序",
+    "stepsHeading": "七个步骤（以游泳池为例）",
+    "registerCta": "登记课程报名意向",
+    "wechatBox": {
+      "heading": "第一次使用微信？",
+      "line1": "预约系统是一个“小程序”——运行在微信内的小应用，无需另外安装任何软件，预约完全免费。",
+      "line2": "微信在国际应用商店均可下载：安装并登录后，回到本页扫描上方二维码即可。"
+    },
+    "s1": {
+      "title": "打开小程序并选择运动",
+      "body": "扫描二维码，或进入微信公众号“浙大国际校区微后勤”，点击“公共服务”→“体育场馆”。如需英文界面，请点击右上角 English，然后选择运动项目，例如“游泳”。",
+      "alt": "小程序首页，“游泳”按钮已圈出"
+    },
+    "s2": {
+      "title": "查看场馆并点击预订",
+      "body": "场馆页面显示开放时间与设施信息。点击票券旁的“预订”。",
+      "alt": "场馆页面，“预订”按钮已圈出"
+    },
+    "s3": {
+      "title": "选择日期与时间",
+      "body": "点击日历选择日期，在“场次分类”下选择时间段，设置票数（最多2张），然后点击“下一步”。",
+      "alt": "日期与时间选择页，场次列表与“下一步”按钮已圈出"
+    },
+    "s4": {
+      "title": "确认订单",
+      "body": "请核对日期、时间与场馆无误。票券为与手机号绑定的电子票。",
+      "alt": "订单确认页"
+    },
+    "s5": {
+      "title": "添加证件并确认",
+      "body": "请添加实名证件（学生证或护照），姓名须一致，否则无法入场。勾选同意浙大泳池规定后，点击“立即支付”。票价为0.00元，不会产生任何费用。",
+      "alt": "证件录入与支付页，确认按钮已圈出"
+    },
+    "s6": {
+      "title": "查看票券",
+      "body": "预约记录显示在“待使用”中。到场后点击“马上检票”，也可通过“赠送好友”将票转赠他人。",
+      "alt": "“待使用”票券列表，检票按钮已圈出"
+    },
+    "s7": {
+      "title": "在入口出示二维码",
+      "body": "点击底部“入场”，在闸机处出示二维码。二维码每3分钟刷新，须实时出示，截图无效。",
+      "alt": "入场二维码页面"
+    },
+    "goodToKnow": {
+      "heading": "温馨提示",
+      "headingZh": "Good to know",
+      "g1": "预约免费。",
+      "g2": "每次预约最多2张票。",
+      "g3": "请携带预约时使用的证件，票证实名。",
+      "g4": "排球：一场比赛请同时预订南场(S)与北场(N)。",
+      "g5": "网球与壁球：请自备球拍与球。",
+      "g6": "临时闭馆信息发布于小程序首页“资讯”栏。"
+    }
+  },
+  "registerPage": {
+    "title": "报名意向",
+    "titleZh": "Register interest",
+    "intro": "首页课程为拟开设方案，尚未排期——所示时间均为示例。欢迎登记意向，我们将汇总转交体育馆管理方。",
+    "fields": {
+      "name": "姓名",
+      "contact": "邮箱或微信号",
+      "role": "身份",
+      "programs": "意向课程",
+      "schedule": "期望时间",
+      "instructor": "教练偏好（选填）",
+      "message": "留言（选填）"
+    },
+    "roles": {
+      "student": "学生",
+      "staff": "教职工",
+      "other": "其他"
+    },
+    "programs": {
+      "general": "一般咨询",
+      "strength": "力量训练私教与小班课",
+      "swim": "游泳入门课",
+      "clinics": "球类技巧训练营",
+      "newcomer": "新手导览与器械介绍",
+      "groupFitness": "团体健身课（试点）"
+    },
+    "scheduleOptions": {
+      "any": "时间灵活",
+      "weekdayEve": "工作日晚间",
+      "weekendAm": "周末上午"
+    },
+    "sampleTag": "(sample 示例)",
+    "submit": "提交报名意向",
+    "submitOpened": "已打开您的邮箱应用",
+    "recapTitle": "您的邮件内容",
+    "copyMessage": "复制内容",
+    "recapNote": "如果邮箱应用没有打开，可复制以上内容，发送到下方地址。",
+    "preSubmitHint": "提交后将打开您的邮箱应用并预填内容——在邮箱中点击发送前，不会发出任何邮件。",
+    "requiredLegend": "* 为必填项",
+    "requiredMsg": "请填写此项。",
+    "programsRequired": "请至少选择一门课程。",
+    "copyAddress": "复制邮箱地址",
+    "copied": "已复制",
+    "mailSubject": "课程报名意向：国际校区体育馆",
+    "sentNote": "邮件将通过您自己的邮箱应用发送，本网站不存储任何信息。",
+    "emailFallback": "没有邮箱应用？复制地址后自行发送："
+  },
+  "timetable": {
+    "title": "课程时间表",
+    "titleZh": "Class timetable",
+    "sub": "一周拟开设课程一览。时间与教练均为示例——课程方案待体育馆确认。",
+    "filterActivity": "活动",
+    "activityAll": "全部活动",
+    "filterPeriod": "时段",
+    "periodAny": "不限时段",
+    "periodMorning": "上午",
+    "periodAfternoon": "下午",
+    "periodEvening": "晚上",
+    "days": [
+      "周一",
+      "周二",
+      "周三",
+      "周四",
+      "周五",
+      "周六",
+      "周日"
+    ],
+    "today": "今天",
+    "sampleWeek": "示例周",
+    "min": "分钟",
+    "emptyDay": "当天暂无课程。",
+    "emptyDayHint": "课程确认后将不断充实。",
+    "emptyFilter": "没有符合筛选条件的课程。",
+    "clear": "清除筛选",
+    "note": "所示时间与教练均为示例。体育馆确认正式课程后，本页将更新为正式课程表。",
+    "cta": "报名意向"
+  }
+}

@@ -1,0 +1,430 @@
+{
+  "meta": {
+    "siteTitle": "iZJU Gymnasium 国际校区体育馆",
+    "siteDescription": "Facilities, opening hours, safety rules and WeChat booking for the ZJU International Campus Gymnasium in Haining.",
+    "bookingTitle": "How to book",
+    "bookingDescription": "A seven-step guide to booking any Gymnasium facility through the WeChat mini program: free, in about a minute.",
+    "registerTitle": "Register interest",
+    "registerDescription": "Register your interest in the Gymnasium's proposed programs and classes, from personal training to beginner swimming.",
+    "timetableTitle": "Class timetable | iZJU Gymnasium",
+    "timetableDescription": "The full week of proposed group classes and training sessions at the iZJU Gymnasium. Sample schedules, pending Gymnasium approval."
+  },
+  "nav": {
+    "home": "Home",
+    "booking": "How to Book",
+    "register": "Register interest",
+    "langSwitchLabel": "Language",
+    "primaryNavLabel": "Primary",
+    "homeAria": "iZJU Gymnasium home",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "skipToContent": "Skip to content",
+    "timetable": "Timetable"
+  },
+  "header": {
+    "bookButton": "Book on WeChat",
+    "bookShort": "Book"
+  },
+  "modal": {
+    "scanLine": "Scan with WeChat to open the booking mini program",
+    "scanLineZh": "微信扫码打开预约小程序",
+    "searchHint": "Can't scan? Open the Official Account <zh>浙大国际校区微后勤</zh> and tap <zh>公共服务</zh> → <zh>体育场馆</zh>.",
+    "guideLink": "Step-by-step guide",
+    "close": "Close",
+    "newToWeChat": "New to WeChat? It works internationally; the step-by-step guide below starts from installing it."
+  },
+  "placeholders": {
+    "qrAlt": "WeChat mini program QR code",
+    "qrPending": "Mini program QR pending from Gymnasium",
+    "qrPendingZh": "小程序二维码待提供"
+  },
+  "home": {
+    "hero": {
+      "title": "iZJU Gymnasium",
+      "titleZh": "国际校区体育馆",
+      "line": "Pools, courts and a fitness center for students and staff. Find a facility, check its hours, then book on WeChat.",
+      "ctaFacilities": "See facilities",
+      "ctaBooking": "How to book",
+      "photoAlt": "The indoor swimming pool at Gymnasium A",
+      "stats": {
+        "facilities": "facilities",
+        "sports": "sports",
+        "pool": "m heated pool",
+        "classes": "class programs"
+      }
+    },
+    "hours": {
+      "heading": "Opening hours",
+      "headingZh": "开放时间",
+      "todayCaveat": "Holiday hours may differ; see the mini program.",
+      "majorLabel": "Most facilities:",
+      "major": "Mon–Fri 13:00–22:00 · weekends & holidays 09:00–22:00",
+      "poolLabel": "Swimming pool:",
+      "pool": "Mon–Fri 17:30–21:00 · weekends & holidays 13:30–21:00",
+      "updated": "Hours last updated: December 2026. If a facility is temporarily closed, you'll find the notice in the mini program under <zh>资讯 (News)</zh>.",
+      "todayLine": "Today, {day}: most facilities {most}, swimming pool {pool}."
+    },
+    "chips": {
+      "all": "All",
+      "gym-a": "Gym A",
+      "gym-b": "Gym B",
+      "outdoor": "Outdoor"
+    },
+    "facilitiesPage": {
+      "heading": "Facilities",
+      "headingZh": "场馆设施",
+      "intro": "Fifteen facilities across two gymnasiums and outdoors. Each card shows where it is and when it's open.",
+      "chipsLabel": "Facility groups"
+    },
+    "facilities": {
+      "groups": {
+        "gym-a": "Gymnasium A",
+        "gym-aZh": "体育馆A",
+        "gym-b": "Gymnasium B",
+        "gym-bZh": "体育馆B",
+        "outdoor": "Outdoor",
+        "outdoorZh": "室外场地"
+      },
+      "labels": {
+        "weekdays": "Mon–Fri",
+        "weekends": "Weekends & holidays",
+        "outdoorTag": "Outdoor",
+        "tbc": "to be confirmed",
+        "book": "Book",
+        "walkIn": "Walk-in: no booking needed",
+        "alwaysOpen": "Open 24 hours"
+      },
+      "items": {
+        "pool": {
+          "name": "Swimming Pool",
+          "nameZh": "游泳池",
+          "note": "Book a swimming ticket. Swim cap required. Hot showers and lockers."
+        },
+        "fitness": {
+          "name": "Fitness Center",
+          "nameZh": "健身房",
+          "note": "Cardio machines and free weights."
+        },
+        "squash": {
+          "name": "Squash Courts",
+          "nameZh": "壁球馆",
+          "note": "Glass-door courts. Bring your own racket and ball."
+        },
+        "badmintonA": {
+          "name": "Badminton Hall · Gym A",
+          "nameZh": "羽毛球馆 · A馆",
+          "note": "Indoor courts with nets set up. Bring your own racket and shuttlecock."
+        },
+        "volleyball": {
+          "name": "Volleyball Court",
+          "nameZh": "排球场",
+          "note": "Book both Court S and Court N for one game."
+        },
+        "pickleball": {
+          "name": "Pickleball Courts",
+          "nameZh": "匹克球场",
+          "note": "Indoor courts. Bring your own racket and balls."
+        },
+        "tableTennis": {
+          "name": "Table Tennis Hall",
+          "nameZh": "乒乓球馆",
+          "note": "Many tables. Bring your own racket and balls."
+        },
+        "badmintonB": {
+          "name": "Badminton Hall · Gym B",
+          "nameZh": "羽毛球馆 · B馆",
+          "note": "Indoor courts with nets set up. Bring your own racket and shuttlecock."
+        },
+        "basketballB": {
+          "name": "Basketball Court · Gym B",
+          "nameZh": "篮球场 · B馆",
+          "note": "Indoor court. No booking needed; just walk in."
+        },
+        "tennisSemi": {
+          "name": "Semi-outdoor Tennis Courts",
+          "nameZh": "风雨网球场",
+          "note": "Covered, so usable in light rain. Bring your own racket and balls."
+        },
+        "tennisEast": {
+          "name": "East Outdoor Tennis Courts",
+          "nameZh": "东侧室外网球场",
+          "note": "Floodlit, with a practice wall. Bring your own racket and balls."
+        },
+        "tennisWest": {
+          "name": "West Outdoor Tennis Courts",
+          "nameZh": "西侧室外网球场",
+          "note": "Floodlit. Bring your own racket and balls."
+        },
+        "basketball": {
+          "name": "Outdoor Basketball Courts",
+          "nameZh": "室外篮球场",
+          "note": "Floodlit at night."
+        },
+        "football": {
+          "name": "Football Field",
+          "nameZh": "足球场",
+          "note": "Floodlit, with a shelter shed."
+        },
+        "track": {
+          "name": "Outdoor Running Track",
+          "nameZh": "室外跑道",
+          "note": "No booking needed: walk in any time. The lights turn off at 23:00."
+        }
+      }
+    },
+    "programs": {
+      "heading": "Programs & classes",
+      "headingZh": "拟开设课程",
+      "intro": "Group classes and coaching shaped by what our campus survey asked for. Schedules and instructors are examples.",
+      "badge": "Proposed, pending approval",
+      "sampleTag": "(sample 示例)",
+      "cta": "Register interest",
+      "items": {
+        "strength": {
+          "name": "Personal training & small-group strength",
+          "nameZh": "力量训练私教与小班课",
+          "instructorZh": "王教练",
+          "evidence": "Survey basis: 21 of 46 respondents train mainly for strength.",
+          "level": "All levels",
+          "desc": "Personal training built around free weights and progressive strength work. Sessions run in small groups of up to four, so every athlete still gets individual coaching on form, technique and progression week by week. Includes a simple strength plan you can follow between sessions."
+        },
+        "swim": {
+          "name": "Beginner swimming lessons",
+          "nameZh": "游泳入门课",
+          "instructorZh": "陈教练",
+          "evidence": "Survey basis: highest average interest among swimmers (4.75 of 5).",
+          "level": "Beginner",
+          "desc": "Beginner-friendly lessons in the 25-metre heated pool. Each session covers breathing, body position and one stroke focus, with the coach on the deck giving feedback to every swimmer. Swim cap is required; lanes are reserved for the class."
+        },
+        "clinics": {
+          "name": "Sport skills clinics",
+          "nameZh": "球类技巧训练营（羽毛球·篮球·壁球）",
+          "instructorZh": "李教练",
+          "evidence": "Survey basis: second-largest goal group, 12 of 46.",
+          "level": "Improver",
+          "desc": "Short, focused technique sessions for badminton, basketball and squash: footwork, strokes and match play, led by a coach for that sport. Sign up per sport per week. Bring your own racket for the racket sports."
+        },
+        "newcomer": {
+          "name": "Newcomer orientation & machine introductions",
+          "nameZh": "新手导览与器械介绍",
+          "instructorZh": "张教练",
+          "evidence": "Survey basis: 16 of 46 respondents are newcomers.",
+          "level": "Newcomers",
+          "desc": "A one-hour guided introduction to the Gymnasium: how the mini program booking works, a walk through the fitness floor, and a hands-on introduction to the main machines with a coach beside you. Leave knowing exactly how to train on your own."
+        },
+        "groupFitness": {
+          "name": "Group fitness classes (pilot)",
+          "nameZh": "团体健身课（试点）",
+          "instructorZh": "刘教练",
+          "evidence": "Survey basis: listed last; would start as a short pilot.",
+          "level": "All levels",
+          "desc": "Coach-led 45-minute circuit classes in the indoor halls, rotating stations mixing cardio and strength at whatever intensity you bring. No experience needed; the coach scales every station. Runs as a pilot term first."
+        }
+      },
+      "carouselLabel": "Programs carousel",
+      "prev": "Previous programs",
+      "next": "Next programs",
+      "viewDetails": "View details",
+      "detail": {
+        "about": "About this program",
+        "schedule": "Schedule",
+        "instructor": "Instructor",
+        "level": "Level",
+        "location": "Location",
+        "cta": "Register interest",
+        "back": "Back to home",
+        "sampleNote": "(sample)",
+        "aboutZh": "课程简介"
+      },
+      "timetableLink": "View the full class timetable"
+    },
+    "bookingShort": {
+      "heading": "How to book",
+      "headingZh": "如何预约",
+      "s1": "Open the mini program",
+      "s2": "Pick a sport",
+      "s3": "Tap 预订 (Book) and choose a time",
+      "s4": "Show the 入场 (Entry) QR code at the entrance",
+      "cta": "Full booking guide"
+    }
+  },
+  "safety": {
+    "heading": "Safety",
+    "headingZh": "安全须知",
+    "rules": {
+      "r1": "Bring your student or staff ID and your booking QR code.",
+      "r2": "Wear sportswear and clean indoor shoes in all indoor halls.",
+      "r3": "Warm up before you start, and stop if you feel pain or dizziness.",
+      "r4": "Not sure how a machine works? Ask the staff before using it.",
+      "r5": "Pool: shower first, wear a swim cap, and never swim alone.",
+      "r6": "Put equipment back and leave on time for the next booking."
+    },
+    "companions": {
+      "r1": "请携带学生证或工作证，以及预约入场二维码。",
+      "r2": "室内场馆请穿运动服和干净的室内运动鞋。",
+      "r3": "运动前请热身；如感到疼痛或头晕，请立即停止。",
+      "r4": "不会使用器械时，请先询问工作人员。",
+      "r5": "游泳池：入水前先淋浴，佩戴泳帽，不要独自游泳。",
+      "r6": "用完器材请归位，按时离场，方便下一位预约者。"
+    },
+    "hotlineHeading": "Campus hotlines, available 7×24",
+    "hotlineEmergency": "Emergency:",
+    "hotlineMedical": "Medical:",
+    "hotlineCampus": "Campus service:",
+    "hotlinePolice": "Campus police:"
+  },
+  "footer": {
+    "visitHeading": "Visit us",
+    "linksHeading": "Quick links",
+    "bookingHeading": "Booking",
+    "bookingNote": "All bookings are made in the WeChat mini program.",
+    "phonePending": "Front desk phone: to be added",
+    "linkHome": "Home",
+    "linkBooking": "How to Book",
+    "linkRegister": "Register interest",
+    "credit": "Built by the BTW 261 course team, Dec 2026.",
+    "disclaimer": "Hours may change; the WeChat mini program is the source of truth.",
+    "campusLogoAlt": "International Campus, Zhejiang University",
+    "addressLinkLabel": "Open in maps",
+    "linkTimetable": "Class timetable",
+    "phoneLabel": "Gymnasium Building Manager",
+    "officialAccount": "WeChat Official Account",
+    "officialAccountPath": "Open it, then tap",
+    "phoneLabelZh": "体育馆管家"
+  },
+  "bookingPage": {
+    "title": "How to book a facility",
+    "titleZh": "如何预约场馆",
+    "line": "All bookings are made in the iZJU Gymnasium WeChat mini program. It's free and takes about a minute.",
+    "qrCaption": "Scan with WeChat to open the booking mini program",
+    "stepsHeading": "The seven steps, using the Swimming Pool as the example",
+    "registerCta": "Register interest for a program",
+    "wechatBox": {
+      "heading": "New to WeChat?",
+      "line1": "The booking system is a mini program, a small app that runs inside WeChat itself. You don't need to install anything separate, and booking is free.",
+      "line2": "WeChat works internationally: install it from your app store, sign in, then come back and scan the code above."
+    },
+    "s1": {
+      "title": "Open the mini program and pick a sport",
+      "body": "Scan the QR code, or open the WeChat Official Account <zh>浙大国际校区微后勤</zh> and tap <zh>公共服务</zh> (Public services) → <zh>体育场馆</zh> (Gymnasium). Tap English at the top right if you prefer English, then tap your sport, e.g. <zh>游泳</zh> Swimming.",
+      "alt": "Mini program home screen; the Swimming button is circled"
+    },
+    "s2": {
+      "title": "Check the venue and tap Book",
+      "body": "The venue page shows the opening hours and facilities. Tap <zh>预订</zh> (Book) next to the ticket.",
+      "alt": "Venue page with hours; the Book button is circled"
+    },
+    "s3": {
+      "title": "Choose the date and time",
+      "body": "Tap the calendar to pick a date, choose a time slot under <zh>场次分类</zh> (Session), and set how many tickets (up to 2). Tap <zh>下一步</zh> (Next).",
+      "alt": "Date and time picker; the session list and Next button are circled"
+    },
+    "s4": {
+      "title": "Check your order",
+      "body": "Make sure the date, time and venue are right. The ticket is an e-ticket (<zh>电子票</zh>) linked to your phone number.",
+      "alt": "Order summary screen"
+    },
+    "s5": {
+      "title": "Add your ID and confirm",
+      "body": "Add your real-name ID (student ID card or passport); the name must match, or you can't get in. Tick the box to agree to the ZJU pool rules, then tap <zh>立即支付</zh> (Pay now). The price is 0.00 yuan, so nothing is charged.",
+      "alt": "ID entry and payment screen; the confirm button is circled"
+    },
+    "s6": {
+      "title": "Find your ticket",
+      "body": "Your booking appears under <zh>待使用</zh> (To use). Tap <zh>马上检票</zh> (Check in) when you arrive. You can also give the ticket to a friend with <zh>赠送好友</zh>.",
+      "alt": "Ticket list under To use; the Check-in button is circled"
+    },
+    "s7": {
+      "title": "Show the QR code at the entrance",
+      "body": "Open <zh>入场</zh> (Entry) in the bottom bar and show the QR code at the gate. It refreshes every 3 minutes and must be shown live; a screenshot won't work.",
+      "alt": "Entry QR code screen"
+    },
+    "goodToKnow": {
+      "heading": "Good to know",
+      "headingZh": "温馨提示",
+      "g1": "Booking is free.",
+      "g2": "Up to 2 tickets per booking.",
+      "g3": "Bring the same ID you booked with; tickets are real-name only.",
+      "g4": "Volleyball: book both Court S and Court N for one game.",
+      "g5": "Tennis and squash: bring your own racket and balls.",
+      "g6": "If a facility is temporarily closed, you'll find the notice in the mini program under <zh>资讯</zh> (News)."
+    }
+  },
+  "registerPage": {
+    "title": "Register interest",
+    "titleZh": "报名意向",
+    "intro": "The programs on the home page are proposed, not yet scheduled; schedules shown are examples. Register your interest and we'll share it with Gymnasium management.",
+    "fields": {
+      "name": "Name",
+      "contact": "Email or WeChat ID",
+      "role": "I am a…",
+      "programs": "Programs of interest",
+      "schedule": "Preferred time",
+      "instructor": "Instructor preference (optional)",
+      "message": "Message (optional)"
+    },
+    "roles": {
+      "student": "Student",
+      "staff": "Staff",
+      "other": "Other"
+    },
+    "programs": {
+      "general": "General enquiry",
+      "strength": "Personal training & small-group strength",
+      "swim": "Beginner swimming lessons",
+      "clinics": "Sport skills clinics",
+      "newcomer": "Newcomer orientation & machines",
+      "groupFitness": "Group fitness (pilot)"
+    },
+    "scheduleOptions": {
+      "any": "Any time / flexible",
+      "weekdayEve": "Weekday evenings",
+      "weekendAm": "Weekend mornings"
+    },
+    "sampleTag": "(sample 示例)",
+    "submit": "Submit registration",
+    "submitOpened": "Opened your email app",
+    "recapTitle": "Your message, ready to send",
+    "copyMessage": "Copy message",
+    "recapNote": "If your mail app didn't open, copy this and send it to the address below.",
+    "preSubmitHint": "Submitting opens your email app with a prefilled message; nothing is sent until you press send there.",
+    "requiredLegend": "* required",
+    "requiredMsg": "Please fill this in.",
+    "programsRequired": "Pick at least one program.",
+    "copyAddress": "Copy e-mail address",
+    "copied": "Copied",
+    "mailSubject": "Program interest: iZJU Gymnasium",
+    "sentNote": "Sent from your own e-mail app. This website stores nothing.",
+    "emailFallback": "No mail app? Copy the address and send it yourself:"
+  },
+  "timetable": {
+    "title": "Class timetable",
+    "titleZh": "课程时间表",
+    "sub": "The whole week of proposed classes in one view. Times and instructors are examples; the program is pending Gymnasium approval.",
+    "filterActivity": "Activity",
+    "activityAll": "All activities",
+    "filterPeriod": "Time period",
+    "periodAny": "Any time",
+    "periodMorning": "Morning",
+    "periodAfternoon": "Afternoon",
+    "periodEvening": "Evening",
+    "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "today": "Today",
+    "sampleWeek": "Sample week",
+    "min": "min",
+    "emptyDay": "No classes scheduled on this day.",
+    "emptyDayHint": "The timetable grows as programs are confirmed.",
+    "emptyFilter": "No classes match your filters.",
+    "clear": "Clear filters",
+    "note": "Schedules and instructors shown are examples 示例. When the Gymnasium confirms the real classes, this page becomes the live timetable.",
+    "cta": "Register interest"
+  }
+}

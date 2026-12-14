@@ -1,0 +1,32 @@
+ZJUI Gymnasium website - image list
+
+brand/
+  zju-emblem.png                      Round ZJU emblem - header (top left) and browser tab icon
+  zju-international-campus-logo.jpg   Full International Campus logo - footer (white background)
+
+facilities/   (Home page facility cards)
+  swimming-pool-gym-a-1f.jpg          Swimming Pool - Gym A, 1F (also the welcome banner photo)
+  fitness-center-gym-a-1f.jpg         Fitness Center - Gym A, 1F
+  squash-gym-a-1f.jpg                 Squash Courts - Gym A, 1F
+  badminton-gym-a-3f.jpg              Badminton Hall - Gym A, 3F
+  volleyball-gym-a-3f.jpg             Volleyball Court - Gym A, 3F
+  pickleball-gym-a-3f.jpg             Pickleball Courts - Gym A, 3F (real photo, added Dec 13 2026)
+  table-tennis-gym-b-1f.jpg           Table Tennis Hall - Gym B, 1F
+  badminton-gym-b-3f.jpg              Badminton Hall - Gym B, 3F
+  basketball-gym-b-2f.jpg             Basketball Court - Gym B, 2F (real photo, added Dec 13 2026; walk-in, no booking)
+  tennis-semi-outdoor.jpg             Semi-outdoor Tennis Courts
+  tennis-east-outdoor.jpg             East Outdoor Tennis Courts
+  tennis-west-outdoor.jpg             West Outdoor Tennis Court
+  basketball-outdoor.jpg              Outdoor Basketball Courts
+  football-field.jpg                  Football Field
+  track-outdoor.jpg                   Outdoor Running Track (added Dec 13 2026; open 24 hours, walk-in — image is low-res, replace when possible)
+
+booking/   (How to Book page, one per step)
+  mini-app-qr.jpg                WeChat mini program QR (real, supplied Dec 14 2026)
+  step1-home-tap-swimming.png         Step 1 - open the mini program and pick a sport
+  step2-pool-page-tap-book.png        Step 2 - venue page, tap Book
+  step3-choose-date-and-time.png      Step 3 - choose date, time slot and number of tickets
+  step4-confirm-order.png             Step 4 - check the order
+  step5-id-and-pay.png                Step 5 - add ID, tick the rules, tap Pay now (free)
+  step6-my-tickets.png                Step 6 - find the ticket, tap Check in
+  step7-entry-qr.png                  Step 7 - show the entry QR code at the gate

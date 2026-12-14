@@ -1,0 +1,150 @@
+@import "tailwindcss";
+
+/* ─── ZJU Gymnasium design tokens ───
+   Locked by the Build Guide; three layers per design-system practice:
+   primitive (raw) → semantic (role) → component-level in @theme. */
+@theme {
+  /* primitives */
+  --color-zju-blue: #003f88;
+  --color-zju-blue-deep: #00306b;
+  --color-zju-blue-ring: #2a5fad;
+  --color-zju-sky: #e7eef8;
+  --color-zju-sky-line: #d8e2f0;
+  --color-zju-ink: #1a2433;
+  --color-zju-soft: #5a6478;
+
+  /* semantic aliases (used by components) */
+  --color-brand: var(--color-zju-blue);
+  --color-brand-hover: var(--color-zju-blue-deep);
+  --color-brand-ring: var(--color-zju-blue-ring);
+  --color-surface: var(--color-zju-sky);
+  --color-line: var(--color-zju-sky-line);
+  --color-ink: var(--color-zju-ink);
+  --color-soft: var(--color-zju-soft);
+
+  /* type */
+  --font-heading: "Archivo Variable", "Noto Sans SC Variable", system-ui, sans-serif;
+  --font-body: "Source Sans 3 Variable", "Noto Sans SC Variable", system-ui, sans-serif;
+
+  /* shape */
+  --radius-card: 12px;
+  --radius-ctl: 8px;
+
+  /* motion */
+  --ease-out-soft: cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-white text-ink font-body antialiased;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* Section anchors clear the sticky header */
+section[id] {
+  scroll-margin-top: 88px;
+}
+
+/* Modal entrance — overlay fade + slight rise on the card (ported to body,
+   so no transformed ancestor can trap it). Killed by reduced-motion above. */
+html.js .modal-overlay {
+  animation: modal-fade 0.2s var(--ease-out-soft) both;
+}
+html.js .modal-card {
+  animation: modal-rise 0.25s var(--ease-out-soft) both;
+}
+@keyframes modal-fade {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes modal-rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+
+/* Browser surfaces from the palette (craft floor) */
+::selection {
+  background: var(--color-zju-sky);
+  color: var(--color-zju-ink);
+}
+input,
+textarea,
+select {
+  caret-color: var(--color-zju-blue);
+}
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ─── Scroll reveals (IntersectionObserver; design-plan §6) ───
+   Progressive enhancement: styles only apply when JS has flagged <html>,
+   so content is never hidden without scripting. */
+html.js .reveal {
+  opacity: 0;
+  transform: translateY(12px);
+  transition:
+    opacity 0.25s var(--ease-out-soft),
+    transform 0.25s var(--ease-out-soft);
+}
+html.js .reveal.is-revealed {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  html.js .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Visible focus everywhere, on blue and on white */
+:focus-visible {
+  outline: 3px solid var(--color-brand-ring);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Hero entrance — the page's one orchestrated load moment */
+html.js .hero-enter {
+  opacity: 0;
+  transform: translateY(16px);
+  animation: hero-in 0.5s var(--ease-out-soft) forwards;
+}
+html.js .hero-enter-l2 {
+  animation-delay: 0.12s;
+}
+html.js .hero-enter-l3 {
+  animation-delay: 0.24s;
+}
+@keyframes hero-in {
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html.js .hero-enter {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+  }
+}
